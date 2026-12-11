@@ -10,6 +10,7 @@ describes, and version it there. Delete these comments as you fill it in.
 
 - **Status:** draft <!-- draft | gated | superseded by <link> -->
 - **Date:** YYYY-MM-DD
+- **Owner:** <name> <!-- named beforehand; belongs to the spec, does not rotate -->
 - **Lead:** <name>
 - **Driver:** <name>
 - **Present:** <names>
@@ -17,8 +18,12 @@ describes, and version it there. Delete these comments as you fill it in.
 ## Intent
 
 <!--
-10 minutes. Why this work exists, in plain language, stated by one person
-without interruption. Not the solution. The group's only job here is to
+Before the session, each person writes two lines alone and brings them:
+what the work is for, and what would make it wrong. The session opens
+with them read aloud.
+
+10 minutes. Then why this work exists, in plain language, stated by the
+owner without interruption. Not the solution. The group's only job here is to
 find where they disagree with it, so if nobody can disagree with what
 ends up written, it is not specific enough yet.
 -->
@@ -83,7 +88,8 @@ already-exists, halfway-done, tried-twice.
 <!--
 The honest section: it tells the agent and the reviewers where judgment
 was deferred on purpose rather than omitted by accident. Every row needs
-an owner, or it is not deferred, it is dropped.
+an owner, or it is not deferred, it is dropped. Concerns from the
+read-back land here too.
 -->
 
 | Decision | Owner | Decide by |
@@ -93,8 +99,11 @@ an owner, or it is not deferred, it is dropped.
 ## Gate
 
 <!--
-5 minutes. All four, or the ticket goes back and the agent does not run.
-A failed gate is a finding, not a failure.
+5 minutes. The lead reads the four checks aloud. A check fails when
+anyone says it does and the driver can write down why. A deferral counts
+only if this run doesn't depend on the answer. The gate passes when all
+four hold and no objection stands; otherwise the ticket goes back and
+the agent does not run. A failed gate is a finding, not a failure.
 -->
 
 - [ ] Intent stated
@@ -106,10 +115,16 @@ A failed gate is a finding, not a failure.
 
 <!--
 Read-back first: the driver reads this file aloud, top to bottom. Then
-the lead asks each person, by name. Silence isn't an answer, everyone
-answers. Objections get logged or resolved; consent gets recorded.
+the lead asks each person, by name. Silence isn't an answer. There are
+three answers, and whoever raises a point says which it is.
+
+Consent gets recorded. An objection says the spec as written will be
+wrong: the driver writes the reason down as a sentence about the spec,
+and the room changes the spec until the person who raised it says it is
+answered. A concern is anything less, and goes into Open Decisions with
+an owner.
 -->
 
-| Person | Consent or objection | Logged as |
+| Person | Consent, objection or concern | Logged as |
 | --- | --- | --- |
 |  |  |  |

@@ -16,15 +16,15 @@ That's a harder discipline than explaining something to a colleague who shares t
 
 But open source teaches a second discipline. Not over-sharing.
 
-As little as possible, as much as needed. Too little context and the stranger can't engage. Too much and the contributor has made their problem the stranger's problem. They have to sort through noise to find what actually matters. The discipline is knowing what to leave out: what's assumed, what's load-bearing, what would change the answer if it were different.
+As little as possible, as much as needed. Too little context and the stranger can't engage. Too much and the contributor has made their problem the stranger's problem. The stranger has to sort through noise to find what actually matters. The discipline is knowing what to leave out: what's assumed, what's load-bearing, what would change the answer if it were different.
 
 It's the same discipline as writing a good prompt. Too much context and the agent loses focus, chases the noise, produces something that addresses everything it was told and misses what was meant. Too little and it fills the gaps with confident guesses. The discipline runs past the single prompt: knowing when to clear a session that has run too long and start fresh, scoped to the real problem, is part of the same skill.
 
-There's a failure mode minimum viable context is designed to prevent. The XY problem.[^c7-xy] Someone has problem X, thinks the solution is Y, asks for help with Y, and the person helping them never finds out about X. The answer to Y lands, it doesn't solve anything, and everyone wasted time.
+There's a failure mode minimum viable context is designed to prevent. The XY problem.[^c7-xy] Someone has problem X, thinks the solution is Y, asks for help with Y, and the person helping them never finds out about X. The answer to Y lands, it doesn't solve anything, and everyone has wasted time.
 
-It's endemic in open source. Someone asks a specific question about a specific implementation detail, and three comments in a maintainer asks "what are you actually trying to do," and the real problem surfaces. Which has a completely different, usually simpler solution.
+It's endemic in open source. Someone asks a specific question about a specific implementation detail, and three comments in, a maintainer asks "what are you actually trying to do," and the real problem surfaces. Which has a completely different, usually simpler solution.
 
-It's equally endemic in AI prompting. The engineer prompts for Y, the agent implements Y confidently, and X remains unsolved. The agent doesn't ask what they're actually trying to do. It assumes Y is the right question because they asked it.
+It's equally endemic in AI prompting. The engineer prompts for Y, the agent implements Y confidently, and X remains unsolved. The agent rarely asks what they're actually trying to do, and when it does, it asks from inside the question it was given. It assumes Y is the right question because they asked it.
 
 Minimum viable context means surfacing X before asking about Y. It means providing the right context, not just enough of it. The actual problem, not the assumed solution.
 
@@ -40,7 +40,7 @@ The senior in a code review would have stopped them before that. "What are you a
 
 Without that environment, the junior keeps getting output. Just not always the right output. And they don't yet have the experience to tell the difference between a good answer to a bad question and a good answer to the right one.
 
-The AI doesn't teach that distinction. It's too helpful. It tries regardless of how vague the input is. It doesn't say "your question is too vague." That's useful once they know how to evaluate the output. It's a trap when they don't yet know what good looks like.
+The AI doesn't teach that distinction. It's too helpful. It tries regardless of how vague the input is. It rarely says "your question is too vague." That's useful once they know how to evaluate the output. It's a trap when they don't yet know what good looks like.
 
 ---
 
@@ -56,9 +56,9 @@ That's the Alexandria Problem: not an event but a process. The library doesn't b
 
 And AI removes the friction so efficiently that no one notices the burning until the smoke is already gone.
 
-It's the Codex problem from the first chapter, seen from the inside this time. What never leaves someone's head is exactly what the next agent can't reach, and a private prompt is how it stays there.
+It's the Codex finding from the first chapter, seen from the inside this time. What never leaves someone's head is exactly what the next agent can't reach, and a private prompt is how it stays there.
 
-It happened in code reviews, in pair programming, in the hallway conversation where a senior explained why the approach was wrong while the work was still an idea.
+That transfer used to happen in code reviews, in pair programming, in the hallway conversation where a senior explained why the approach was wrong while the work was still an idea.
 
 AI tools, used individually, break that transfer. Just by being available. The junior doesn't need to ask the senior. The agent is faster and less intimidating. The senior doesn't need to explain; they can just do it themselves.
 
@@ -88,10 +88,10 @@ When the senior's attention shifts upward, from implementation to architecture, 
 
 The senior whose attention has shifted to the architectural plane has a new responsibility in the room: to pull the junior up with them. To ask the questions that make architectural thinking visible: why this approach, what happens at scale, what would break this in six months. And to ask them not just in private, but in the room, with the junior present and expected to engage. Otherwise the junior develops a different and narrower skill: valuable, but not the same as learning to think architecturally.
 
-The skill that makes a great engineer is the one thing the agent can't teach, because it's learned by watching a human do it. If the room goes quiet, the next generation inherits the tools without the judgment that makes the tools worth having.
+The skill that makes a great engineer is the one thing that doesn't arrive with the agent's answer, because it's learned by watching a human do it. If the room goes quiet, the next generation inherits the tools without the judgment that makes the tools worth having.
 
 But if the room is where that judgment transfers, how does anyone know the transfer is working? How does anyone know the understanding is actually shared and not just assumed?
 
 [^c7-naur]: This is Peter Naur's claim from "Programming as Theory Building" — cited, in full, in the introduction. Naur held that a new programmer can only acquire the theory of a program through active engagement with the people who already hold it, and that the theory itself cannot be written down. He drew the conclusion at maximum strength: a program whose team has left should be discarded and rewritten, because the theory died with the room.
-[^c7-xy]: Coined by Mark Jason Dominus in a 2001 comp.lang.perl.misc post; popularized since via xyproblem.info.
-[^c7-skillformation]: Anthropic put numbers on this in a randomized controlled trial: junior engineers learning a new library with AI assistance scored 17% lower on comprehension minutes later — nearly two letter grades — with the largest gap in debugging, while the speed gain was not statistically significant. How they used the tool decided the outcome: those who delegated generation or leaned on AI to debug scored lowest; those who asked conceptual questions or interrogated the generated code preserved their learning, and the conceptual-inquiry group, errors and all, was among the fastest. The authors note the study used a chat assistant, not an agentic tool, and expect agentic impacts to be more pronounced. Judy Hanwen Shen and Alex Tamkin, "How AI Impacts Skill Formation" (Anthropic, January 2026; arXiv:2601.20245).
+[^c7-xy]: Coined by Mark Jason Dominus in a 2001 comp.lang.perl.misc post; popularized since via [xyproblem.info](https://xyproblem.info).
+[^c7-skillformation]: Anthropic put numbers on this in a randomized controlled trial: professional developers learning a library new to them with AI assistance scored 4.15 points lower on a 27-point comprehension quiz minutes later — 15.4% of the quiz, or two grade points — with the largest gap in debugging, while the speed gain was not statistically significant. How they used the tool decided the outcome: those who delegated generation or leaned on AI to debug scored lowest; those who asked conceptual questions or interrogated the generated code preserved their learning, and the conceptual-inquiry group, errors and all, was among the fastest. The trial measured what one person learns alone, most of them years into the job; that the same loss lands hardest on juniors, and breaks what passes between a senior and a junior, is this chapter's step and not the study's. The authors note the study used a chat assistant, not an agentic tool, and expect agentic impacts to be more pronounced. Judy Hanwen Shen and Alex Tamkin, "How AI Impacts Skill Formation" (Anthropic, January 2026; arXiv:2601.20245, figures from the corrected v3 of November 2026).

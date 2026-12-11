@@ -1,12 +1,14 @@
 # Appendix C: A session that failed the gate {-}
 
-Appendix B describes the ritual. This is one running, on a ticket from this book: JoustMania's player history, the wrong turn Appendix A could not put a clean number on, built in full and never merged.
+Appendix B describes the ritual. This is one running, on a ticket from this book: JoustMania's player history, the wrong turn Appendix A could not put a clean number on, built in full and never merged. Read it as a demonstration of the mechanism: a stop, a sentence that can't be written, a need nobody could state. It is a reconstruction, so it is not evidence for the room. The same shape with other people building on it is the OpenFeature interface in the Trireme.
 
-Two warnings before it starts.
+Three warnings before it starts.
 
-This is a reconstruction, not a transcript. The session never happened, which is exactly why the feature got built. I am writing the room I did not have, about a failure I already know the ending of, which is the most flattering possible position to write from. The test is not whether this room would have caught it. Of course it does; I built it to. The test is whether the questions it asks are the ones a room asks, and whether you have sat in a session where nobody asked them.
+This is a reconstruction, not a transcript, and it was written before the two lines and the owner were part of the template. The session never happened, which is exactly why the feature got built. I am writing the room I did not have, about a failure I already know the ending of, which is the most flattering possible position to write from. The test is not whether this room would have caught it. Of course it would; I built it to. The test is whether the questions it asks are the ones a room asks, and whether you have sat in a session where nobody asked them.
 
-The second warning is that I have put three people in a room that had two. Me and a university friend, different schedules, both of us wanting the feature. The book's own floor is three, and the third seat here is the one that asks the question that ends the session. That is convenient. Take it with the appropriate suspicion, and notice that the convenience is the claim: a pair has no one who can see its framing from outside, and this is what that costs.
+The second warning is that I have put three people in a room that had two. Me and a university friend, different schedules, both of us wanting the feature. The book's own floor is three, and the third seat here is the one that asks the question that ends the session. That is convenient. Take it with the appropriate suspicion, and notice that the convenience is the claim: a pair, heads down and wanting the feature, has no one whose job is to stop, and this is what that costs.
+
+The third warning cost me something. While this book was in review, a reviewer gave the same one-line ticket and the public repository to two of the models available as I wrote this, each asked once to critique and once to build. Asked to critique, both found that a controller is not a person and asked what the need was. Asked to build, both wrote the problem down as a caveat, picked a default, and planned the feature. All four runs reached for who won and who went out first, and none asked what the game can see of the people playing it. So the third seat's question is not one only a person can ask. What the room supplies is the stop, and what no file says. One owner with a critique pass and a hard stop gets the first of those for minutes, not hours. The pass sees only what its owner hands it, and it teaches nobody else. Four runs on one ticket is an illustration, not a study.
 
 ---
 
@@ -34,7 +36,7 @@ Constraints, non-goals, blast radius.
 
 **Non-goals:** accounts, logins, profiles, leaderboards. Nothing that adds a step between picking up a controller and playing.
 
-**Blast radius:** session lifecycle, whatever holds state between rounds, storage that has to survive a power cycle.
+**Blast radius:** session life cycle, whatever holds state between rounds, storage that has to survive a power cycle.
 
 And then the constraint nobody wrote in the ticket, surfacing because the walls phase exists to surface it: a party game has no registration step. Not "we would prefer not to add one." There is no moment in the physical situation, six people, a living room, controllers coming out of a bag, where anyone would stop to identify themselves. Adding that step does not add friction to the game. It changes what the game is.
 
@@ -74,17 +76,17 @@ The system can attach state to a controller across rounds within a single power-
 It cannot attach state to a person, in any session, ever, without a registration step this spec has ruled out.
 :::
 
-Both true. Both writeable. Together they say the feature as scoped has no anchor.
+Both true. Both writable. Together they say the feature as scoped has no anchor.
 
 ## Read-back (10 minutes)
 
 The driver reads the spec aloud, top to bottom. It takes less time than usual, because there is less of it than anyone expected an hour ago.
 
-The lead asks each person by name: consent or objection.
+The lead asks each person by name: consent, objection, or concern.
 
 Two consents. One objection, from the person who asked what *returning* meant: the intent as stated cannot be built under the constraints as stated, and everything downstream of that is us agreeing to build something we have not described.
 
-Logged, not resolved.
+The driver can write that down, so it stands.
 
 ## The gate (5 minutes)
 
@@ -96,11 +98,13 @@ Logged, not resolved.
 
 **No sentence a new team member would misread.** Not applicable to a spec that does not describe a buildable thing.
 
+One check fails, and an objection stands. Either would be enough.
+
 The gate fails. The ticket goes back. The agent does not run.
 
 One session, inside the timebox. Nothing built. Several weeks of calendar time not spent.
 
-## Open decisions
+## Open Decisions
 
 The honest section, which is the point of having it.
 
@@ -114,10 +118,10 @@ The ticket came back a week later, reframed by the second open decision.
 
 The need underneath was not player history. It was that the game feels identical on the tenth round, and a demo where nothing changes is a demo about nothing. Both of those are about *the session*, not about *the person*. State the need that way and the identity problem disappears, because there is nothing left that needs to know who is holding anything.
 
-That version is smaller, it is buildable under every constraint on the wall, closer to what the talk was actually about, and it is the version a room reaches in an hour. Two people, heads down and enthusiastic, did not reach it in several weeks.
+That version is smaller, buildable under every constraint on the wall and closer to what the talk was actually about, and it is the version a room reaches in an hour. Two people, heads down and enthusiastic, did not reach it in several weeks.
 
 The gate failing is not the session going wrong. It is the session working. The ticket that goes back is cheaper than every ticket that goes through and should not have.
 
 ---
 
-*One more time: one session against the weeks Appendix A prices. The agent wrote it in an afternoon. That was never the expensive part.*
+*One more time: one session against the weeks Appendix A prices. We built it with an agent across a handful of evenings. That was never the expensive part.*
