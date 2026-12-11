@@ -1,6 +1,6 @@
 # A Fool with a Tool is Still a Fool
 
-*"A fool with a tool is still a fool."*
+*"A fool with a tool is still a fool."*\
 — Grady Booch (attributed)[^c3-booch]
 
 *If judgment is the craft that's left, what does it catch that the tool can't?*
@@ -51,7 +51,7 @@ What "a fool with a tool is still a fool" actually means isn't that AI makes eng
 
 It works as a different set of eyes at a different level of the system. The junior was valuable because he was still reading the code the way you read code before you've developed the habit of trusting the agent's output. He was closer to the behavior than I was.
 
-But that check only works if the team is actually looking. And the same forces that push engineers toward private AI tools push them away from collective attention. Everyone heads down with their own context, their own loop, their own hard-won understanding of how to prompt well. The team starts to feel like a set of individuals who share a codebase rather than a group of people who share a system.
+But that check only works if the team is actually looking. And the same forces that push engineers toward private AI tools push them away from collective attention. Everyone goes heads-down with their own context, their own loop, their own hard-won understanding of how to prompt well. The team starts to feel like a set of individuals who share a codebase rather than a group of people who share a system.
 
 The agent only validates against the prompt. If a prompt reflects one person's understanding of what the system should do, that's all it gives back. The team is the only mechanism that puts more than one person's understanding into the spec before the agent runs.
 
@@ -59,7 +59,7 @@ Prompting skill is the smaller part of what matters here. System thinking is the
 
 A fair objection here: I just hadn't learned to use the tool yet. The two days of burned tokens were a skill problem, not a fundamental limitation of AI. And that's partly true. I did get better. The tool did get more useful as I understood what it needed. But that's exactly the point. The skill the tool requires didn't come with the tool, because it's the kind of thing that used to develop in the room, and when everyone learns to prompt privately, it develops alone or not at all.
 
-Extreme Programming[^c3-xp] made this argument in the nineties: understanding develops through collaboration, not in isolation. The industry mostly ignored it in favor of individual productivity metrics and frameworks that optimized the team away.
+Extreme Programming[^c3-xp] made this argument in the nineties: understanding develops through collaboration, not in isolation. The industry mostly found it too expensive, and chose individual productivity metrics and frameworks that optimized the team away.
 
 AI is making the XP argument unavoidable by forcing the team to do what the tool can't.
 
@@ -67,9 +67,9 @@ AI is making the XP argument unavoidable by forcing the team to do what the tool
 
 The junior was doing *recognition work*: catching the wrong shape before it compounds. It's a skill, and it doesn't only belong to juniors. An eval checks output against intent someone already encoded; recognition catches drift from intent nobody had encoded yet, before there's a test to write.
 
-It's quiet, constant work. It surfaces in a code review, in exploring an unfamiliar part of the codebase, in the planning pass before a spec goes to the agent. An engineer reaching for a pattern the team abandoned two years ago. A hand-rolled utility that duplicates what the shared library already provides. None of it is catastrophic. All of it gets more expensive the longer it stays. And none of it is something the agent catches reliably, because it doesn't know what clean looks like in this particular system, accumulated over time. The engineer does, from having been in the system, from having seen the messy version enough times to recognize it on sight. The eye develops through exposure. It can't be specced, and an agent can't be prompted to have it.
+It's quiet, constant work. It surfaces in a code review, in exploring an unfamiliar part of the codebase, in the planning pass before a spec goes to the agent. An engineer reaching for a pattern the team abandoned two years ago. A hand-rolled utility that duplicates what the shared library already provides. None of it is catastrophic. All of it gets more expensive the longer it stays. And none of it is something the agent catches reliably, because it doesn't know what clean looks like in this particular system, accumulated over time. The engineer does, from having been in the system, from having seen the messy version enough times to recognize it on sight. The eye develops through exposure. It can't be specced, and what an agent has of it is whatever someone thought to write down.
 
-What I do with the recognition matters as much as the recognition. Reviewing agent-generated code on the JoustMania codebase, I noticed it had built three separate structures to track one piece of state where a single one would have been clean. It worked. It passed the tests. And it meant every future change would touch three places instead of one.
+What I do with the recognition matters as much as the recognition. Reviewing agent-generated code on the JoustMania codebase, I noticed the agent had built three separate structures to track one piece of state where a single one would have been clean. It worked. It passed the tests. And it meant every future change would touch three places instead of one.
 
 I didn't fix it. I created a ticket.
 

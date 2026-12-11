@@ -289,6 +289,14 @@ own stats aren't visible from this side. The old `"pdf-download"` /
 `"epub-download"` events stop at the switch; direct hits on the old file
 URLs were never counted.
 
+The free sample links (`"sample-pdf"` / `"sample-epub"`) go straight to
+Leanpub's own sample files, `leanpub.com/leftoftheloop/sample.pdf` and
+`.epub`. Those are served by Leanpub from whatever sample was last
+uploaded there, so the site never needs a new link when the sample
+changes — but the line beside the link names the sample's chapters (the
+introduction, the first and the fifth), and that has to follow
+`001-sample-note.md` upstream if the subset ever changes.
+
 The two living-page links are tracked the same way (`"template"` /
 `"further-reading"`), which is the signal for whether the book's promise
 of material beyond the draft is one anyone follows.

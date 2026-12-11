@@ -1,13 +1,13 @@
 # The End of a Craft?
 
-*"Craftsmanship names an enduring, basic human impulse, the desire to do a job well for its own sake."*
+*"Craftsmanship names an enduring, basic human impulse, the desire to do a job well for its own sake."*\
 — Richard Sennett, *The Craftsman* (2008)[^c2-sennett]
 
 *If the agent does the building, what's left that only a person can do?*
 
 Everyone is asking this out loud now and most of the answers are either panic or a sales pitch.
 
-The honest answer is the work that can't be prompted: the judgment before the prompt exists and after the agent has run.[^c2-4d] The agent is extraordinary at building what it's told to build. It has no opinion about whether that was the right thing to build, or whether the system it's being added to is becoming something coherent or something nobody can hold.
+The honest answer is the work that can't be prompted: the judgment before the prompt exists and after the agent has run.[^c2-4d] The agent is extraordinary at building what it's told to build. It builds the wrong thing as willingly as the right one, and it doesn't answer for whether the system it's being added to is becoming something coherent or something nobody can hold.
 
 That judgment has a name once it's shared. Direction. And it's the part of the craft the agent doesn't touch.
 
@@ -21,11 +21,11 @@ It's fair to push back that the agent isn't blind to that history anymore. Memor
 
 And more of the picture isn't automatically better. A context swollen with every past decision can drag the agent down the way a session left running too long does, because the bloat buries the signal, and only a person can tell which part is still load-bearing and which has turned to noise. A fresh, well-aimed start often beats a long one carrying everything it ever accumulated.
 
-The judgment shows up before anything gets built. Which approach. What scope is worth it. What "good enough" means for this team, this week. Deciding that is direction work, and it's irreducibly human.
+The judgment shows up before anything gets built. Which approach. What scope is worth it. What "good enough" means for this team, this week. Deciding that is direction work, and it belongs to the people who will answer for it.
 
 ---
 
-Over one Christmas I built a Rust evaluation engine that compiled to WebAssembly, a small program in a language I'd never written a line of. The same open-source specification had a separate implementation in five languages: Python, Java, .NET, TypeScript, and Rust, and each was quietly making slightly different decisions at the edges. One engine compiled to WebAssembly meant one set of decisions, every language inheriting the same behavior. The agent wrote every line. I couldn't have. What I brought was the judgment around it: that the disagreement between the five was the actual problem to solve, that a single shared engine was the way to end it, and that a rough holiday prototype was enough to prove the idea. The agent built. I decided what was worth building, why, and how we'd know it worked.
+Over one Christmas I built a Rust evaluation engine that compiled to WebAssembly, a small program in a language I'd never written a line of. The open source specification I worked on had separate implementations in five languages (Python, Java, .NET, TypeScript, and Rust), and each was quietly making slightly different decisions at the edges. One engine compiled to WebAssembly meant one set of decisions, every language inheriting the same behavior. The agent wrote every line. I couldn't have. What I brought was the judgment around it: that the disagreement between the five was the actual problem to solve, that a single shared engine was the way to end it, and that a rough holiday prototype was enough to prove the idea. The agent built. I decided what was worth building, why, and how we'd know it worked.
 
 > That division is the whole shape of the work now. The agent on implementation. The person on direction.
 
@@ -37,7 +37,7 @@ Direction has two failure modes, and the agent will flag neither.
 
 The first is that nobody holds it at all. The work still gets done: tickets close, features ship, the agent never tires. But every decision is made against a local picture, and the local pictures slowly stop agreeing. The system becomes one thing in one corner and a different thing in another. Months later someone reaches a choice that no longer fits and goes looking for the reason it was made, and there isn't one, because the person who made it was answering a smaller question at the time. Nothing announces this. It's the most expensive kind of drift exactly because no single step ever looked wrong.
 
-The second is subtler, because it looks like the problem is solved: one person holds the direction, and a direction held by one person is just an opinion. The moment someone else builds against a different picture of where the system is going, the work diverges quietly, because nobody is wrong, they're just pointed differently. A Northstar only does its job when the team is steering by the same one. And a shared direction doesn't come from one person thinking clearly. It comes from a room.
+The second is subtler, because it looks like the problem is solved: one person holds the direction, and a direction held by one person is just an opinion. The moment someone else builds against a different picture of where the system is going, the work diverges quietly, because nobody is wrong, they're just pointed differently. A north star only does its job when the team is steering by the same one. And a shared direction doesn't come from one person thinking clearly. It comes from a room.
 
 That's the argument the rest of this book has to earn. For now it's enough to say the craft didn't end. One craft did, the implementation most engineers built their identity on. What replaced it is the judgment that implementation used to crowd out.
 
@@ -45,4 +45,4 @@ So the craft survives, moved up to direction, the high, slow plane, where the sy
 
 [^c2-sennett]: Richard Sennett, *The Craftsman* (Yale University Press, 2008).
 [^c2-4d]: This is "Discernment" in the 4D Framework for AI Fluency — Delegation, Description, Discernment, Diligence — developed by Rick Dakan and Joseph Feller with Anthropic ([aifluencyframework.org](https://aifluencyframework.org)). The framework names the individual competencies for working with AI; this book is about the shared understanding a team builds before those competencies have anything reliable to act on.
-[^c2-agents]: AGENTS.md is an open format for agent instruction files (agents.md), adopted across a range of coding agents.
+[^c2-agents]: AGENTS.md is an open format for agent instruction files ([agents.md](https://agents.md)), adopted across a range of coding agents.

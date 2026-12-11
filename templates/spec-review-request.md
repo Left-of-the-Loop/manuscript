@@ -12,7 +12,8 @@ Delete these comments as you fill it in.
 -->
 
 **Spec:** `<path/to/spec.md>`
-**Merge owner:** @<name> <!-- rotates, like the room's lead -->
+**Owner:** @<name> <!-- holds the pen, answers for the spec after it merges -->
+**Merge lead:** @<name> <!-- rotates, like the room's lead; calls convergence at the deadline -->
 **Converges by:** YYYY-MM-DD <!-- two working days, not two weeks -->
 
 ## What this proposes
@@ -33,16 +34,20 @@ way. A proposal that can be approved without being read will be.
 
 This section exists because async has no driver. In the room, an idea
 reaches the document only by passing through someone else's hands. Here
-one person holds the pen, so their framing is the document. This is where
+the owner holds the pen, so their framing is the document. This is where
 you hand the pen back.
 -->
 
 ## Reviewers
 
 <!--
-Named people, not a team handle. Every named reviewer responds or this
-does not merge; silence isn't an answer here either. An objection is a
-blocking comment, not a thread that trails off.
+Named people, not a team handle. Each reviewer's two lines, what the
+work is for and what would make it wrong, reach the owner before the
+draft is written. Every named reviewer responds or this does not merge;
+silence isn't an answer here either. An objection is a blocking comment,
+not a thread that trails off; a concern is an ordinary one. A blocking
+comment or a missing answer at the deadline fails the spec, the same as
+a failed gate.
 -->
 
 - [ ] @
@@ -57,13 +62,13 @@ blocking comment, not a thread that trails off.
 ## Revision note
 
 <!--
-Written by the merge owner before merging: what changed under challenge,
+Written by the owner before merging: what changed under challenge,
 and why. A spec that merges unchanged is the async version of a room that
 nodded.
 -->
 
 ## Merge condition
 
-The concerns have been addressed and the understanding is shared. The
+No blocking comment is open and the understanding is shared. The
 test is not whether this merged; it is whether the team could explain the
 decisions without the document.

@@ -22,7 +22,7 @@ We had also stopped doing planning sessions. I'm not sure exactly when. It wasn'
 
 The missing thing wasn't documentation. It was the conversation that produced it. Better documents preserve understanding; they don't create it. The creating happened in the room. When the room went away, the understanding went with it. The documents stayed. But documents can't be asked. Documents can't notice when a technical decision made six weeks ago no longer fits what the system looks like.
 
-And then I came along with an AI power tool and started shipping against that gap at three times the previous pace.
+And then I came along with an AI power tool and started shipping against that gap at three times the previous volume.
 
 Nobody could review fast because nobody had been in the room when the thinking happened, and half the thinking had never been written down at all.
 
@@ -44,13 +44,15 @@ Addy Osmani, writing about loop engineering in June 2026, quoted Boris Cherny, h
 
 The loop amplifies whatever understanding the team brings to it. If the team didn't build shared understanding before the loop ran, the loop executes the misalignment faster. The boulder doesn't just go up faster; it goes up faster in the wrong direction.
 
+A cap on open work would have drained my review queue, and it is the cheaper fix for volume. It would not have told us the player history was pointless. That takes a question, asked before the build, and the question is what this book is about.
+
 Eliyahu Goldratt's Theory of Constraints[^c1-goldratt] says one simple thing: optimizing anything that isn't the bottleneck doesn't improve throughput. It just moves work faster toward the constraint. If shared understanding is the bottleneck, if the team's ability to agree on what to build is what limits delivery, then making implementation faster doesn't help. It produces more output against a constraint that hasn't moved.
 
 > The boulder goes up faster. The constraint was never the pushing.
 
 Some teams will read this and disagree. They removed the planning sessions, went AI-first, doubled their output, and things are working fine. They might be right. For now. What "for now" means varies: sometimes it's the first time a senior engineer leaves and the system becomes inexplicable to the people who remain. Sometimes it's the first time a feature request surfaces a decision nobody remembered making. Sometimes it's the moment the codebase gets complex enough that the informal knowledge can't hold it together anymore. Speed without shared understanding creates debt that compounds invisibly.
 
-That paragraph is unfalsifiable as written, and I would rather say so than let it stand. If every team that disagrees is simply pre-symptomatic, nothing counts as evidence against me, and an argument that cannot lose is not worth your time. So here is what would settle it: a team runs a deliberate convergence practice with a gate, in whatever shape it takes, for a quarter, and watches whether the numbers that matter move. If none of them do, the book was wrong about that team, and the debt I just described was a story I told myself. Which numbers, and how to count them so the answer means something, is Appendix A. I would rather hand you the test at the front than at the back.
+That paragraph is unfalsifiable as written, and I would rather say so than let it stand. If every team that disagrees is simply pre-symptomatic, nothing counts as evidence against me, and an argument that cannot lose is not worth your time. So here is what would settle it: a team runs a deliberate convergence practice with a gate, in whatever shape it takes, for two quarters, on the decisions it can't easily take back, and counts the work it abandons and the decisions it reverses. If that count doesn't move, the book was wrong about that team, and the debt I just described was a story I told myself. How to count them so the answer means something is Appendix A. I would rather hand you the test at the front than at the back.
 
 Most teams I see have done the same thing I did. They've added AI to the implementation end of the process and called it transformation. It's just acceleration, and acceleration without a better process gets to the wrong place faster.
 
@@ -70,7 +72,7 @@ The agent runs the fastest loop anyone has ever had, and there is only one thing
 
 The input is the problem.
 
-OpenAI described this precisely after shipping roughly one million lines of production code with Codex agents: "from the agent's point of view, anything it cannot access in-context effectively does not exist."[^c1-codex] Knowledge in Slack threads, in documents, in someone's head: invisible to the system. The agent builds from what it can see. What it can't see might as well not exist.
+OpenAI described this precisely after building an internal product of roughly a million lines with Codex agents: "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist."[^c1-codex] Knowledge in Slack threads, in documents, in someone's head: invisible to the system. The agent builds from what it can see. What it can't see might as well not exist.
 
 Garbage in, garbage out, just faster. If the prompt reflects a thin scoping document that a product manager wrote on a six-month horizon while everyone else was working on tickets, the output will be confidently, efficiently wrong.
 
@@ -98,7 +100,7 @@ What I needed wasn't a better AI tool. I needed the team to converge on intent b
 
 The process was the problem. But the process isn't the only thing AI changes. It also changes what's left for the people inside it.
 
-[^c1-loop]: Addy Osmani, "Loop Engineering" ([addyosmani.com/blog/loop-engineering/](https://addyosmani.com/blog/loop-engineering/)), quoting Boris Cherny of Anthropic.
+[^c1-loop]: Addy Osmani, "Loop Engineering" ([addyosmani.com/blog/loop-engineering/](https://addyosmani.com/blog/loop-engineering/), 7 June 2026), quoting Boris Cherny of Anthropic.
 [^c1-goldratt]: Eliyahu M. Goldratt and Jeff Cox, *The Goal* (North River Press, 1984); the Theory of Constraints.
-[^c1-argyris]: Chris Argyris and Donald Schön drew the distinction in *Theory in Practice: Increasing Professional Effectiveness* (Jossey-Bass, 1974); Argyris made it famous three years later in "Double Loop Learning in Organizations" (*Harvard Business Review*, September 1977). Single-loop learning corrects errors against goals it takes as given. Double-loop learning questions the goals. The agent loop is a single loop by construction, and the fastest one ever built: the goal is the prompt, and nothing inside the loop can reach it. The second loop is what the rest of this book is about.
+[^c1-argyris]: Chris Argyris and Donald Schön drew the distinction in *Theory in Practice: Increasing Professional Effectiveness* (Jossey-Bass, 1974); Argyris made it famous three years later in "Double Loop Learning in Organizations" (*Harvard Business Review*, September–October 1977). Single-loop learning corrects errors against goals it takes as given. Double-loop learning questions the goals. The agent loop is a single loop by construction, and the fastest one ever built: the goal is the prompt, and nothing inside the loop can reach it. The second loop is what the rest of this book is about.
 [^c1-codex]: OpenAI, "Harness Engineering: Leveraging Codex in an Agent-First World" ([openai.com/index/harness-engineering/](https://openai.com/index/harness-engineering/)).

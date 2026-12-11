@@ -2,15 +2,15 @@
 
 *The trireme's rowers sat in three banks at three different heights. The lowest worked their oars through leather sleeves close to the waterline and saw almost nothing of where the ship was going. It was the fastest warship in the ancient world because all three ranks pulled to one rhythm.*
 
-*If predictability is the proof, what kind of team produces it?*
+*If predictability is what a team can show, what kind of team produces it?*
 
 ---
 
-Team sizes have always been a function of the bottleneck. In traditional agile, 7 to 10 people was the recommended unit, calibrated to sustain an implementation pipeline. The number was the answer to a specific question: how many people does it take to keep implementation moving?
+Team sizes have always been a function of the bottleneck. *The Scrum Guide*'s number is ten or fewer, "small enough to remain nimble and large enough to complete significant work within a Sprint."[^c9-scrum] The upper limit was always about staying nimble, which is converging by another name. Until 2020 the guide set a lower one too, three, and it answered a specific question: how many people does it take to keep implementation moving?
 
-Agents change the answer, because they change the question. Convergence is now the bottleneck. As the session fills up, the shared picture takes longer to build.
+Agents change the answer, because they change the question. When the artifact arrives faster than a team can agree on it, convergence is the bottleneck. As the session fills up, the shared picture takes longer to build.
 
-So the logic that produced 7-to-10 person teams no longer applies. The right team size is now the largest group that can still converge.
+Where that holds, the logic that produced the lower bound no longer applies. The right team size is now the largest group that can still converge.
 
 ---
 
@@ -20,7 +20,7 @@ Someone who holds the system direction, the direction work from the End of a Cra
 
 Someone who watches the ground. The behavioral edge cases, the implementation details, the things that drift when nobody is looking. This is often where juniors do their most valuable work. The junior catching what the senior's attention has moved past, the dynamic from the Fool with a Tool chapter, is by design.
 
-Someone who manages the outside. Stakeholder pressure, organizational noise, the requests that arrive before anyone has had time to spec them. The Stakeholder Navigator from the Product Owner is Dead chapter. With that role filled, the room stays protected long enough to think. That protection is a decision, not a default. A Navigator who lets every stakeholder request straight into the room has only relocated the noise. The judgment call, what gets deferred and what gets named as a problem in the next status update, sits with whoever holds that seat, and it looks like management from the outside because it is.
+Someone who manages the outside. Stakeholder pressure, organizational noise, the requests that arrive before anyone has had time to spec them. The Stakeholder Navigator from the Product Owner is Dead chapter. With that role filled, the room stays protected long enough to think. That protection is a decision, not a default. A Stakeholder Navigator who lets every stakeholder request straight into the room has only relocated the noise. The judgment call, what gets deferred and what gets named as a problem in the next status update, sits with whoever holds that seat, and it looks like management from the outside because it is. It is still a seat inside the team. The Navigator sits in the session as one of the people thinking, bringing the need and not a finished answer, and that is the bet of moving product thinking into the team.
 
 The agent is the fourth, running only after the other three have done their work.
 
@@ -40,9 +40,9 @@ Three kinds of attention, and nobody assigned any of them. Someone with eyes on 
 
 And underneath them, redundancy. The fix didn't go through on one person's say-so. Other maintainers weighed in, pushed on the interface argument, approved it. No single mental model decided the outcome, and no single departure could have taken the understanding with it.
 
-So how many people does that take? Not one per function: the seats overlap, and one person can hold two. As many functions as the problem requires, as few people as the work can sustain. Two people can build a shared understanding. What a pair can't build is a view of itself. Three creates the triangle, the space where a third perspective surfaces what two people, heads down together, stop seeing.
+So how many people does that take? Not one per function: these are standing seats on the team, held between sessions as well as in them, and they overlap, so one person can hold two. As many functions as the problem requires, as few people as the work can sustain. Two people can build a shared understanding. What a pair can't build is a view of itself. Three creates the triangle, the space where a third perspective surfaces what two people, heads down together, stop seeing.
 
-None of this is against pairing, or against the pair the Agora's door opens with: one task, two people, is how you learn the shape, and a pair executing an agreed direction was never the risk. The floor is about the standing practice, and it is older than software. Sociology has known since 1908 that two and three are different structures, not different sizes.[^c9-simmel] The epistemic version is this book's: a pair has no one who can see the framing from outside it. The third seat isn't extra capacity. It's the first seat from which the pair can be seen at all.
+None of this is against pairing, or against the pair the Agora ends on: one task, two people, is how you learn the shape, and a pair executing an agreed direction was never the risk. The floor is about the standing practice, and it is older than software. Sociology has known since 1908 that two and three are different structures, not different sizes.[^c9-simmel] The epistemic version is this book's: a pair, heads down together, has no one placed to stop it and ask. The third seat isn't extra capacity. It's the first seat from which the pair can be seen at all.
 
 Resilience reaches the same number by a different argument. One person holding critical system knowledge is a single point of failure. Two creates a dependency. Three creates a floor that survives someone going heads down, someone leaving, someone getting pulled onto something else.
 
@@ -50,7 +50,7 @@ Resilience reaches the same number by a different argument. One person holding c
 
 ---
 
-Still, some organizations will have teams of 15 or 20 people, for good reasons: scale, domain breadth, regulatory complexity. What changes is how those teams structure themselves internally.
+Still, some organizations will have teams of fifteen or twenty people, for good reasons: scale, domain breadth, regulatory complexity. What changes is how those teams structure themselves internally.
 
 The model that works is stream-aligned teams[^c9-tt]: smaller units, each converging on their slice of the problem, each holding deep shared understanding within their domain. Subject matter experts who own their territory. The larger team doesn't need a single room where everyone understands everything. It needs enough boundary knowledge between units that handoffs don't lose context.
 
@@ -62,9 +62,10 @@ As teams grow larger, agents multiply, and output speeds up, the gap between wha
 
 The model has a clear limit. The three-role unit contains drift inside a domain: someone holds the direction, someone watches the ground, someone manages the outside, and the picture stays shared because the room is small enough to keep it shared. What it doesn't contain on its own is drift between domains: the gap that opens when ten of those rooms each stay aligned internally and slowly stop aligning with each other. No structure closes that gap by itself. It stays closed only as long as the stream-aligned teams keep choosing to re-share what they've learned, often enough, and early enough, that the divergence never compounds.
 
-That between-domains problem is the layer where Team Topologies operates. Skelton and Pais map how teams should be shaped and interact at scale, so cognitive load never exceeds what a team can carry: the inter-team question of how the rooms hand off to each other. This book sits one layer down, on the understanding a single room has to build before the agent runs. Team Topologies assumes the work is already understood and optimizes the handoffs; this book argues the understanding has to be built first, and that it takes at least these three functions in the room together. The two are adjacent, not competing; cognitive load exceeding capacity and shared understanding failing to form are the same symptom seen from two layers: teams drifting, decisions made in isolation, systems nobody fully holds.
+That between-domains problem is the layer where *Team Topologies* operates: Skelton and Pais map how teams should be shaped and interact at scale. This book sits one layer down, on the understanding a single room has to build before the agent runs. The two are adjacent, not competing.
 
 That's the honest limit. The structure buys aligned domains, not an aligned organization. The only thing that buys the second is the thing the book has been pointing at all along: a room people actually use, repeated at every level that needs one. What has to hold is the room, and the connections between rooms. Whether they exist, and whether people use them, decides everything else.
 
+[^c9-scrum]: Ken Schwaber and Jeff Sutherland, *The Scrum Guide* (2020), which adds "typically 10 or fewer people." The floor is the 2017 edition's, three to nine for the Development Team: "Fewer than three Development Team members decrease interaction and results in smaller productivity gains." That count left out the Product Owner and the Scrum Master. The 2020 edition dropped it.
 [^c9-simmel]: Georg Simmel, *Soziologie* (1908); in English, *The Sociology of Georg Simmel*, trans. Kurt H. Wolff (Free Press, 1950), the chapters on the quantitative determination of the group: no majority, no mediating third, no structure that survives either member's departure until the third seat exists. Simmel's third party mediates conflict and interest; applying the structure to shared understanding and blind spots is this book's extension.
 [^c9-tt]: Matthew Skelton and Manuel Pais, *Team Topologies: Organizing Business and Technology Teams for Fast Flow* (IT Revolution, 2019).

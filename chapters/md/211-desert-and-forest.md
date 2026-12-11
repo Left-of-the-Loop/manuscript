@@ -1,20 +1,20 @@
 # The Forest and the Desert
 
-*Beth Andres-Beck and Kent Beck describe two working environments, the Forest and the Desert. The desert runs on the assumption that there is never enough, not enough time, not enough trust, not enough slack, so everyone moves fast and alone. The forest runs on the assumption of enough, and so its paths are shared, and learning accumulates in the undergrowth.*[^c10-forest]
+*Beth Andres-Beck and Kent Beck describe two working environments, the Forest and the Desert. The desert runs on the assumption that there is never enough, not enough time, not enough trust, not enough slack, so everyone moves fast and alone. The forest runs on the assumption of enough, and so its paths are shared, and learning accumulates in the undergrowth.*[^c11-forest]
 
 *If the right structure holds understanding, what keeps it alive over time?*
 
-Kent Beck built Extreme Programming[^c10-xp] on the conviction that software development is a social activity, that the team is not overhead but the mechanism through which good software gets made. XP was largely set aside in favor of frameworks that separated thinking from building, planning from implementation, people from each other.
+Kent Beck built Extreme Programming[^c11-xp] on the conviction that software development is a social activity, that the team is not overhead but the mechanism through which good software gets made. XP was largely set aside as too expensive, in favor of frameworks that separated thinking from building, planning from implementation, people from each other.
 
-AI is the most powerful desert tool ever built. A developer can move faster alone with an agent than any 10x engineer[^c10-10x] could move alone before, and the tool confirms the desert's founding assumption, that there is no time for the team and no longer any need for one. The desert has never been more accessible, or more tempting. Which makes the forest more important than it's ever been, and more fragile.
+AI is the most powerful desert tool ever built. A developer can move faster alone with an agent than any 10x engineer[^c11-10x] could move alone before, and the tool confirms the desert's founding assumption, that there is no time for the team and no longer any need for one. The desert has never been more accessible, or more tempting. Which makes the forest more important than it's ever been, and more fragile.
 
 ---
 
-The Astrolabe can price what the room costs. It can't supply what the Trireme's structure still depends on: a room where uncertainty is discussable.
+The Astrolabe can measure whether the gate pays. It can't supply what the Trireme's structure still depends on: a room where uncertainty is discussable.
 
 The Agora chapter called psychological safety the prerequisite. The sharper version is *epistemic safety*: the conditions where people reveal what they don't know. Where the junior asks the question without calculating the risk first. Where the senior shares the reasoning, not just the conclusion. Where the half-formed thought gets voiced instead of suppressed. Where assumptions become visible before they become decisions.
 
-That room is the precondition for everything the book has argued. Without it there is no shared understanding, no weighted validation, no constructive friction. The XY problem goes uncaught, and the next generation doesn't grow.
+That room is the precondition for everything the book has argued. Without it there is no shared understanding, no weighted validation, no constructive friction. The XY problem goes uncaught, and the next generation doesn't grow. It is a precondition, not an exit: it isn't one of the five things a form keeps, and two flat quarters in an unsafe room still count against the bet.
 
 The process creates the container; the safe room is what fills it.
 
@@ -52,7 +52,7 @@ The 10x engineer of the AI era is the person who makes the room better. Who asks
 
 ---
 
-A counterargument worth taking seriously: some of the best software ever written came from individuals or tiny teams. Linus Torvalds. Wozniak. The early internet. The forest mostly means walking paths with everyone else, and sometimes it means hacking your own trail, and sometimes the trail is exactly the right call. What made those examples work is that the trails led somewhere others could follow. The desert begins where one person holds the full picture and assumes nobody else needs to. The question is what happens when the system gets complex enough that no single person can hold it, when the edge cases live in the gap between what one person knows and what their colleague knows. That's where the forest earns its place: by surviving what the desert can't.
+A counterargument worth taking seriously: some of the best software ever written came from individuals or tiny teams. Linus Torvalds. Steve Wozniak. The early internet. The forest mostly means walking paths with everyone else, and sometimes it means hacking your own trail, and sometimes the trail is exactly the right call. What made those examples work is that the trails led somewhere others could follow. The desert begins where one person holds the full picture and assumes nobody else needs to. The question is what happens when the system gets complex enough that no single person can hold it, when the edge cases live in the gap between what one person knows and what their colleague knows. That's where the forest earns its place: by surviving what the desert can't.
 
 I've developed a small habit at conferences and events. When standing in a group, never close the circle completely. Leave a gap. Physical space that says: this conversation isn't finished, you're welcome to join. No invitation required. Just an open space where someone could step in.
 
@@ -68,13 +68,11 @@ Building the room is slower than moving alone. It requires attention to how thin
 
 It requires, sometimes, someone telling an engineer that their blog post links were not well received.
 
-A team with a safe room and moderate individual capability will outperform a collection of 10x engineers who broke the room, because the room is where the capability compounds. Where the junior's edge case catches the senior's blind spot. Where the misunderstanding surfaces before the agent burns the budget. Where the different perspective changes the direction before it's too late to change.
+I would bet on a team with a safe room and moderate individual capability over a collection of 10x engineers who broke the room, because the room is where the capability compounds. Where the junior's edge case catches the senior's blind spot. Where the misunderstanding surfaces before the agent burns the budget. Where the different perspective changes the direction before it's too late to change.
 
 ---
 
-Set the controls beside each other and they are one apparatus. Consent instead of consensus, so agreement is never performed as unanimity. A rotating lead whose job is closing, not winning. The third seat, the first one from which the pair can be seen at all. And the mirror-law: a team that always agrees is not converging, it is reflecting.
-
-Two things hold at every level. Friction, because mirrors don't catch mistakes. And the room.
+The room's controls, set beside each other, are one apparatus. Consent instead of consensus, so agreement is never performed as unanimity. A rotating lead whose job is closing, not winning. The third seat, the first one from which the pair can be seen at all. And the mirror: a team that always agrees is not converging, it is reflecting.
 
 > Without people saying what they actually think, nothing else holds.
 
@@ -82,6 +80,6 @@ The desert produces output. The forest produces learning. And the learning is th
 
 > The forest grows slowly but survives what the desert cannot.
 
-[^c10-forest]: The forest-and-desert metaphor is Beth Andres-Beck and Kent Beck's. See "Forest & Desert," *Tidy First?* ([tidyfirst.substack.com/p/forest-and-desert](https://tidyfirst.substack.com/p/forest-and-desert)), and Martin Fowler, "Forest And Desert" ([martinfowler.com/bliki/ForestAndDesert.html](https://martinfowler.com/bliki/ForestAndDesert.html)).
-[^c10-xp]: Kent Beck, *Extreme Programming Explained: Embrace Change*, discussed with citation in the introduction.
-[^c10-10x]: "10x engineer" traces to Sackman, Erikson, and Grant's 1968 study on individual programmer productivity variance, popularized in software culture via Steve McConnell's *Code Complete*.
+[^c11-forest]: The forest-and-desert metaphor is Beth Andres-Beck and Kent Beck's. See "Forest & Desert," *Tidy First?* ([tidyfirst.substack.com/p/forest-and-desert](https://tidyfirst.substack.com/p/forest-and-desert)), and Martin Fowler, "Forest And Desert" ([martinfowler.com/bliki/ForestAndDesert.html](https://martinfowler.com/bliki/ForestAndDesert.html)).
+[^c11-xp]: Kent Beck, *Extreme Programming Explained: Embrace Change*, discussed, with citation, in the introduction.
+[^c11-10x]: "10x engineer" traces to Sackman, Erikson, and Grant's 1968 study on individual programmer productivity variance, popularized in software culture via Steve McConnell's *Code Complete*.

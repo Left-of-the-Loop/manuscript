@@ -11,6 +11,60 @@ Each entry has two commit references:
 - **Manuscript** — the commit in the private `aepfli/left-of-the-loop`
   source repo the build was pulled from.
 
+## 2026-12-11 — manuscript `fee395d`
+
+Site: `SITEHASH`
+
+Forty-seven commits, all from one day of review, and the largest change
+to the argument since the draft went up. Nineteen of the twenty-two
+files moved.
+
+- **The gate is triggered by the decision, and the room is everyday.**
+  The Spec Session is no longer something a team runs "when a piece of
+  work is ready". A list of five questions, read out loud when the work
+  is picked up, decides whether it takes the full template; everything
+  else is a probe or a pair. The gate itself has rules now: when a check
+  fails, when a deferral counts, and what passes
+- **Appendix B gains written input, a named owner and other forms.**
+  Everyone brings two lines written alone before the room converges. The
+  spec has an owner who does not rotate. The read-back has three
+  answers, consent, objection and concern. A third form, owner-led
+  without a meeting, is named next to the room and async, with the five
+  things any form has to keep
+- **The Stakeholder Navigator is part of the team and sits in the
+  session**, where the earlier draft kept them out of it
+- **The thesis is stated as a bet**, in the introduction and at the
+  ending, and the argument rests on who answers and who knows rather
+  than on what agents can't do
+- Appendix A becomes a test in three parts that the room can lose, and
+  Appendix C gains a demonstration and what four agent runs did with the
+  ticket
+- **The citations were checked against their sources.** Six are
+  corrected, the METR argument now rests on felt against measured speed,
+  DORA is stated as an association, the Scrum Guide floor is credited to
+  2017, and an unverified 2025 claim is dropped
+- The introduction places the JoustMania talk, Amsterdam 2026, and says
+  what the game is for
+- The lineage is named: Boehm's spiral model, in a sentence, a footnote
+  and a further-reading entry
+- The Phoenix's takeaway is now "If you feel lost, you are not behind",
+  and the Trireme asks what kind of team produces predictability "if
+  predictability is what a team can show" rather than "the proof"
+- A copyedit across the book: sentences that had lost their subject,
+  consistency, footnote format
+
+On the site, `/template` and `/further-reading` are brought up to the
+rewritten appendices, and the two template files follow: `spec.md` gains
+the owner, the two lines and the three answers, and
+`spec-review-request.md` splits the merge owner into owner and merge
+lead. The landing page now links the free sample on Leanpub, as PDF and
+EPUB, from "Read it" and from the end of the excerpt.
+
+The chapter pages are from `fee395d`, the commit the `latest` release
+was built at. `left-of-the-loop-draft.pdf` and `.epub` are **not**
+replaced this time: they have been unlinked since the move to Leanpub
+and stay as the 2026-10-02 draft, so old links keep working.
+
 ## 2026-10-02 — manuscript `93dd34f`
 
 Site: `e0cac20`

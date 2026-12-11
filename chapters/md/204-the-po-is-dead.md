@@ -1,6 +1,6 @@
 # The Product Owner is Dead. Long Live Product Thinking.
 
-*"The king is dead. Long live the king."*
+*"The king is dead. Long live the king."*\
 — traditional proclamation of royal succession
 
 *If the team can catch the wrong shape, who catches the wrong ask?*
@@ -19,7 +19,7 @@ They came back with two pull requests, split by module. I'd meant by feature. Th
 
 They hadn't been careless. The agent hadn't malfunctioned. The instruction, split into two pull requests, was given without the context that would have made it meaningful. The agent filled the gap with the most obvious interpretation of my words, not my intent. What was missing was *minimum viable context*[^c4-mvc]: enough to rule out the obvious wrong reading. The agent did what it was told.
 
-What followed was frustrating for both of us. A lot of back and forth. Tension that shouldn't have been necessary between two people who both wanted the right outcome. We got there eventually: two pull requests, one based on the other, a stacked diff that worked. But the path to it cost time, energy, and goodwill that a shared understanding of the problem upfront would have saved entirely.
+What followed was frustrating for both of us. A lot of back-and-forth. Tension that shouldn't have been necessary between two people who both wanted the right outcome. We got there eventually: two pull requests, one based on the other, a stacked diff that worked. But the path to it cost time, energy, and goodwill that a shared understanding of the problem upfront would have saved entirely.
 
 Nobody validated the need or the approach before the agent ran.
 
@@ -71,9 +71,9 @@ The second part doesn't distribute. Stakeholder navigation requires years of con
 
 I did a version of this as a team captain. Requests came down from above, strange ones, impractical ones, and I made the call on them: some we didn't pursue, some we implemented differently than asked. As long as we honored the defined interface, the implementation was ours. That judgment, deciding what to absorb, what to push back on, what to reshape, is the part that doesn't distribute. It's not product thinking, and it's not something a team picks up in a planning session.
 
-Something more like a Stakeholder Navigator, not a Product Owner in the agile sense. The person who gets the spec in front of the right people at the right moment, manages the review cycle, and protects the team from the noise while they do the thinking.
+Something more like a Stakeholder Navigator, not a Product Owner in the agile sense. The person who gets the spec in front of the right people at the right moment, manages the review cycle, and protects the team's thinking from the noise, as one of the people doing it.
 
-I know how that sounds. A rebranded PO. Partly yes. The difference is ownership. The old model has the PO owning product thinking and managing stakeholders. This one has the team owning product thinking and the navigator owning the organizational interface. That's a real split even if the job title looks similar from the outside. And it's a more sustainable job, more defined, with an off switch.
+I know how that sounds. A rebranded PO. Partly yes. The difference is ownership. The old model has the PO owning product thinking and managing stakeholders. This one has the team owning product thinking and the Navigator owning the organizational interface. That's a real split even if the job title looks similar from the outside. And it's a more sustainable job, more defined, with an off switch.
 
 > The team owns product thinking. The Stakeholder Navigator carries it to the people who can challenge it.
 
@@ -89,7 +89,7 @@ The role evolution is a consequence of that. When the spec carries the shared un
 
 That person still matters, maybe more than before, and they just don't have to carry everything anymore.
 
-The product thinking spreads into the team, and the organizational interface narrows to the one role that protects the room while the team does the thinking. All of it assumes the room exists. A place where the thinking actually happens, and a team that knows how to use it. That's the thing nobody has built yet.
+The product thinking spreads into the team, and the organizational interface narrows to the one role that protects the room from inside it. All of it assumes the room exists. A place where the thinking actually happens, and a team that knows how to use it. That's the thing almost nobody has built yet for a team with an agent at the end of it.
 
 [^c4-mvc]: The name leans on minimum viable product; the discipline leans on the minimal reproducible example that open source and Stack Overflow have demanded for decades. Same instinct, aimed at understanding instead of bug reports.
 [^c4-bockeler]: Birgitta Böckeler, "Harness Engineering for Coding Agent Users," in the "Exploring Gen AI" series ([martinfowler.com/articles/exploring-gen-ai/harness-engineering.html](https://martinfowler.com/articles/exploring-gen-ai/harness-engineering.html)). "Harness engineering" is a shared term. OpenAI uses it too (the Curse of Sisyphus chapter), and Böckeler's earlier memo on it opens by saying she had just read their write-up, so this is one term spreading rather than two people coining it.
