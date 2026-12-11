@@ -13,7 +13,7 @@ Each entry has two commit references:
 
 ## 2026-12-11 — manuscript `fee395d`
 
-Site: `SITEHASH`
+Site: `9c210b8`
 
 Forty-seven commits, all from one day of review, and the largest change
 to the argument since the draft went up. Nineteen of the twenty-two
