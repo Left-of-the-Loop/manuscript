@@ -104,9 +104,10 @@ LIVING = [
     ("template", "The Spec Session, a working template",
      "The Spec Session run sheet, the spec file to take away, and the async "
      "adaptation. The living version of Appendix B of Left of the Loop."),
-    ("further-reading", "Further reading",
-     "Tools, papers and adjacent framings for spec-first work with AI agents. "
-     "The running version of Appendix E of Left of the Loop."),
+    ("further-reading", "Further reading and sources",
+     "Where to read on, and every source Left of the Loop cites: the papers, "
+     "books and measurements the argument stands on. The running version of "
+     "Appendix E."),
     ("changelog", "Changelog",
      "What changed in each update of the Left of the Loop working draft."),
 ]

@@ -45,7 +45,7 @@
   var PAGES = {
     changelog: { path: "/CHANGELOG.md", title: "Changelog" },
     template: { path: "/resources/spec-session.md", title: "The Spec Session" },
-    "further-reading": { path: "/resources/further-reading.md", title: "Further reading" }
+    "further-reading": { path: "/resources/further-reading.md", title: "Further reading and sources" }
   };
 
   var content = document.getElementById("content");

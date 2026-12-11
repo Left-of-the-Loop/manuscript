@@ -145,7 +145,13 @@ are the answer:
 - `/template` renders `resources/spec-session.md` — the Spec Session run
   sheet, plus the async adaptation under the `#async` anchor. Linked from
   the landing page.
-- `/further-reading` renders `resources/further-reading.md`.
+- `/further-reading` renders `resources/further-reading.md`. It holds
+  two lists: *Reading on*, the living version of Appendix E, and
+  *Sources* (`#sources`), everything the book's footnotes cite, grouped
+  by what it carries in the argument. The Sources list is hand-built
+  from the `[^...]` footnotes in `chapters/md`, so after a sync that
+  adds, drops or corrects a footnote, it has to follow: `grep -h '^\[\^'
+  chapters/md/*.md` is the list to check it against.
 - `templates/spec.md` and `templates/spec-review-request.md` are the
   take-away files, served raw. Browsers download rather than display
   `text/markdown`, which is the intended behaviour: they are meant to
