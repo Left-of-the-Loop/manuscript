@@ -60,10 +60,10 @@ the owner, the two lines and the three answers, and
 lead. The landing page now links the free sample on Leanpub, as PDF and
 EPUB, from "Read it" and from the end of the excerpt.
 
-The chapter pages are from `fee395d`, the commit the `latest` release
-was built at. `left-of-the-loop-draft.pdf` and `.epub` are **not**
-replaced this time: they have been unlinked since the move to Leanpub
-and stay as the 2026-10-02 draft, so old links keep working.
+From the `latest` release, built at `fee395d` on push. 116 pages, up
+from 110. The PDF and EPUB are replaced in place; no page links them
+since the move to Leanpub, but links shared before it now reach the
+current draft.
 
 ## 2026-10-02 — manuscript `93dd34f`
 

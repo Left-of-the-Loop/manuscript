@@ -13,10 +13,11 @@ Live at [leftoftheloop.dev](https://leftoftheloop.dev).
 
 - `index.html` — the landing page. Hand-written HTML/CSS, no framework, no
   build step.
-- `left-of-the-loop-draft.pdf` — the last working draft published here
-  (PDF). No longer linked from any page: the book is offered through
-  [Leanpub](https://leanpub.com/leftoftheloop) only. The file stays so
-  links shared before the switch keep working.
+- `left-of-the-loop-draft.pdf` — the current working draft (PDF),
+  replaced at every sync. No longer linked from any page: the book is
+  offered through [Leanpub](https://leanpub.com/leftoftheloop) only. The
+  file stays, and stays current, so links shared before the switch keep
+  working.
 - `left-of-the-loop-draft.epub` — the same, as EPUB. Also unlinked, also
   kept for old links.
 - `CHANGELOG.md` — what changed in the manuscript between each PDF/EPUB
