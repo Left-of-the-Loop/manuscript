@@ -11,11 +11,11 @@ Each entry has two commit references:
 - **Manuscript** — the commit in the private `aepfli/left-of-the-loop`
   source repo the build was pulled from.
 
-## 2026-12-11 — manuscript `fee395d`
+## 2026-12-11 — manuscript `73e659b`
 
 Site: `9c210b8`
 
-Forty-seven commits, all from one day of review, and the largest change
+Forty-eight commits, forty-seven of them from one day of review, and the largest change
 to the argument since the draft went up. Nineteen of the twenty-two
 files moved.
 
@@ -52,6 +52,11 @@ files moved.
   predictability is what a team can show" rather than "the proof"
 - A copyedit across the book: sentences that had lost their subject,
   consistency, footnote format
+- **The drafts open with a copyright page.** The PDF and EPUB carried
+  no rights statement until now. They state the book's terms, all rights
+  reserved with the permissions granted in advance, and leave the ISBNs
+  for the finished editions. "Not for distribution" is gone from the
+  draft stamp, since the draft is distributed
 
 On the site, `/template` and `/further-reading` are brought up to the
 rewritten appendices, and the two template files follow: `spec.md` gains
@@ -60,10 +65,11 @@ the owner, the two lines and the three answers, and
 lead. The landing page now links the free sample on Leanpub, as PDF and
 EPUB, from "Read it" and from the end of the excerpt.
 
-From the `latest` release, built at `fee395d` on push. 116 pages, up
-from 110. The PDF and EPUB are replaced in place; no page links them
-since the move to Leanpub, but links shared before it now reach the
-current draft.
+From the `latest` release, built at `73e659b` on push. 117 pages, up
+from 110. The last commit changed the build and not the prose, so the
+chapter pages are identical at `fee395d` and `73e659b`. The PDF and
+EPUB are replaced in place; no page links them since the move to
+Leanpub, but links shared before it now reach the current draft.
 
 ## 2026-10-02 — manuscript `93dd34f`
 
