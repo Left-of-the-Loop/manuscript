@@ -100,6 +100,48 @@ def write(path, text):
         fh.write(text)
 
 
+# The one line each chapter gives the landing page's carousel.
+#
+# This used to be "the first blockquote in the file", which held only while
+# every chapter's first blockquote was the line meant. Upstream sets pull
+# quotes as blockquotes too, and may put one earlier in a chapter: in
+# December 2026 that silently swapped the Phoenix's line, and would have
+# swapped the Trireme's a sync later. So the line is named here, and the
+# build stops if the chapter no longer carries it word for word.
+#
+# Upstream's story-bible.md keeps a table of each chapter's "argument
+# takeaway". Check a new choice against it.
+TAKEAWAYS = {
+    "201-the-curse-of-sisyphus":
+        "The boulder goes up faster. The constraint was never the pushing.",
+    "202-the-end-of-a-craft":
+        "That division is the whole shape of the work now. The agent on "
+        "implementation. The person on direction.",
+    "203-a-fool-with-a-tool":
+        "The team is the check on what the tool can't see.",
+    "204-the-po-is-dead":
+        "Implementation got cheap. Discovering it was wrong didn't.",
+    "205-the-agora":
+        "The form doesn't matter, but the instinct does.",
+    "206-the-ever-agreeing-genie":
+        "AI agreement is cheap. Human agreement from the right person is not.",
+    "207-the-alexandria-problem":
+        "We were still in the room together. We had stopped thinking together.",
+    "208-the-oracle":
+        "We used to confuse effort with value. AI lets us confuse output "
+        "with value.",
+    "209-the-trireme":
+        "The minimum viable unit is three people.",
+    "210-the-astrolabe":
+        "The organization scales understanding by carrying patterns between "
+        "rooms.",
+    "211-desert-and-forest":
+        "Without people saying what they actually think, nothing else holds.",
+    "212-the-phoenix":
+        "Choose the forest. Even when the desert feels faster. Especially "
+        "when it feels faster.",
+}
+
 LIVING = [
     ("template", "The Spec Session, a working template",
      "The Spec Session run sheet, the spec file to take away, and the async "
@@ -228,10 +270,19 @@ def landing():
         body = open(os.path.join(ROOT, "chapters", "md", name),
                     encoding="utf-8").read().replace("\r\n", "\n")
         q = re.search(r"^\*(If [^*]+\?)\*$", body, re.M)
-        t = re.search(r"^> (.+)$", body, re.M)
-        if not (q and t):
-            raise SystemExit("no question or takeaway in " + name)
-        rows.append((titles[base], q.group(1).strip(), t.group(1).strip()))
+        if not q:
+            raise SystemExit("no guiding question in " + name)
+        t = TAKEAWAYS.get(base)
+        if t is None:
+            raise SystemExit(
+                "no carousel line chosen for %s: add it to TAKEAWAYS" % name)
+        if ("\n> " + t + "\n") not in body:
+            raise SystemExit(
+                "the carousel line for %s is no longer a takeaway in the "
+                "chapter:\n  %s\nIt was reworded or dropped upstream. Choose "
+                "the line again in TAKEAWAYS; this script does not guess."
+                % (name, t))
+        rows.append((titles[base], q.group(1).strip(), t))
 
     items = "\n".join(
         '      <li><span class="ch">%s</span><span class="q">%s</span></li>'

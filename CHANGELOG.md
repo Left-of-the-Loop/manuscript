@@ -11,6 +11,32 @@ Each entry has two commit references:
 - **Manuscript** — the commit in the private `aepfli/left-of-the-loop`
   source repo the build was pulled from.
 
+## 2026-12-15 — manuscript `9a775d1`
+
+Site: `SITEHASH`
+
+Two commits, and one line of the book moved.
+
+- **The Trireme's ceiling is a pull quote.** "The right team size is now
+  the largest group that can still converge" is set as a standout, its
+  wording unchanged. "The minimum viable unit is three people" stays the
+  chapter's takeaway
+- The story bible's two DORA rows are brought in line with the book's
+  wording, which changes nothing a reader sees
+
+**A correction to the entry below.** It said the Phoenix's takeaway had
+become "If you feel lost, you are not behind". It had not. That line was
+added as a pull quote, and the chapter's takeaway is still "Choose the
+forest. Even when the desert feels faster. Especially when it feels
+faster." The landing page's carousel showed the wrong line from
+2026-12-11 until this update, because it took the first standout in each
+chapter and the new one came first. The same thing would have replaced
+the Trireme's line today. The carousel's twelve lines are now named in
+`scripts/build-pages.py`, and the build stops if a chapter no longer
+carries its line word for word. The entry below is corrected in place.
+
+From the `latest` release, built at `9a775d1` on push. 117 pages.
+
 ## 2026-12-11 — manuscript `73e659b`
 
 Site: `9c210b8`
@@ -47,9 +73,10 @@ files moved.
   what the game is for
 - The lineage is named: Boehm's spiral model, in a sentence, a footnote
   and a further-reading entry
-- The Phoenix's takeaway is now "If you feel lost, you are not behind",
-  and the Trireme asks what kind of team produces predictability "if
-  predictability is what a team can show" rather than "the proof"
+- The Phoenix gains a second standout line, "If you feel lost, you are
+  not behind", and the Trireme asks what kind of team produces
+  predictability "if predictability is what a team can show" rather than
+  "the proof"
 - A copyedit across the book: sentences that had lost their subject,
   consistency, footnote format
 - **The drafts open with a copyright page.** The PDF and EPUB carried

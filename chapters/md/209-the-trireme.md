@@ -10,7 +10,9 @@ Team sizes have always been a function of the bottleneck. *The Scrum Guide*'s nu
 
 Agents change the answer, because they change the question. When the artifact arrives faster than a team can agree on it, convergence is the bottleneck. As the session fills up, the shared picture takes longer to build.
 
-Where that holds, the logic that produced the lower bound no longer applies. The right team size is now the largest group that can still converge.
+Where that holds, the logic that produced the lower bound no longer applies.
+
+> The right team size is now the largest group that can still converge.
 
 ---
 
