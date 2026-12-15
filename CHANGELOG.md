@@ -13,7 +13,7 @@ Each entry has two commit references:
 
 ## 2026-12-15 — manuscript `9a775d1`
 
-Site: `SITEHASH`
+Site: `dce9a5e`
 
 Two commits, and one line of the book moved.
 
