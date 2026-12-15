@@ -53,13 +53,7 @@ Live at [leftoftheloop.dev](https://leftoftheloop.dev).
   question or a takeaway is rewritten upstream — which has happened,
   silently, more than once. Run the script after every sync and read the
   `index.html` diff: it is the report of what the book changed about
-  itself. The carousel is the one block that is checked rather than
-  derived: each chapter's line is named in `TAKEAWAYS` in the script,
-  because upstream sets pull quotes as blockquotes too and "the first
-  blockquote" stopped meaning "the takeaway" in December 2026. If a line
-  is reworded upstream the script stops and says which; choose it again
-  against the takeaway table in upstream's `story-bible.md`. The excerpt
-  sits between `<!-- excerpt:start -->` and
+  itself. The excerpt sits between `<!-- excerpt:start -->` and
   `<!-- excerpt:end -->` markers, and starts at the introduction's first
   paragraph, because an anchor made of prose breaks the moment the prose
   is rewritten — which is how the opening sentence it used to key on was

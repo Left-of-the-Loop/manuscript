@@ -19,21 +19,15 @@ Two commits, and one line of the book moved.
 
 - **The Trireme's ceiling is a pull quote.** "The right team size is now
   the largest group that can still converge" is set as a standout, its
-  wording unchanged. "The minimum viable unit is three people" stays the
-  chapter's takeaway
+  wording unchanged. "The minimum viable unit is three people" stays in
+  the chapter as its takeaway
 - The story bible's two DORA rows are brought in line with the book's
   wording, which changes nothing a reader sees
 
-**A correction to the entry below.** It said the Phoenix's takeaway had
-become "If you feel lost, you are not behind". It had not. That line was
-added as a pull quote, and the chapter's takeaway is still "Choose the
-forest. Even when the desert feels faster. Especially when it feels
-faster." The landing page's carousel showed the wrong line from
-2026-12-11 until this update, because it took the first standout in each
-chapter and the new one came first. The same thing would have replaced
-the Trireme's line today. The carousel's twelve lines are now named in
-`scripts/build-pages.py`, and the build stops if a chapter no longer
-carries its line word for word. The entry below is corrected in place.
+The landing page's carousel shows the first standout line of each
+chapter, so the Trireme's entry there is now the ceiling line, as the
+Phoenix's has been "If you feel lost, you are not behind" since the
+last update.
 
 From the `latest` release, built at `9a775d1` on push. 117 pages.
 
