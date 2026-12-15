@@ -11,6 +11,26 @@ Each entry has two commit references:
 - **Manuscript** — the commit in the private `aepfli/left-of-the-loop`
   source repo the build was pulled from.
 
+## 2026-12-15 — manuscript `9a775d1`
+
+Site: `dce9a5e`
+
+Two commits, and one line of the book moved.
+
+- **The Trireme's ceiling is a pull quote.** "The right team size is now
+  the largest group that can still converge" is set as a standout, its
+  wording unchanged. "The minimum viable unit is three people" stays in
+  the chapter as its takeaway
+- The story bible's two DORA rows are brought in line with the book's
+  wording, which changes nothing a reader sees
+
+The landing page's carousel shows the first standout line of each
+chapter, so the Trireme's entry there is now the ceiling line, as the
+Phoenix's has been "If you feel lost, you are not behind" since the
+last update.
+
+From the `latest` release, built at `9a775d1` on push. 117 pages.
+
 ## 2026-12-11 — manuscript `73e659b`
 
 Site: `9c210b8`
@@ -47,9 +67,10 @@ files moved.
   what the game is for
 - The lineage is named: Boehm's spiral model, in a sentence, a footnote
   and a further-reading entry
-- The Phoenix's takeaway is now "If you feel lost, you are not behind",
-  and the Trireme asks what kind of team produces predictability "if
-  predictability is what a team can show" rather than "the proof"
+- The Phoenix gains a second standout line, "If you feel lost, you are
+  not behind", and the Trireme asks what kind of team produces
+  predictability "if predictability is what a team can show" rather than
+  "the proof"
 - A copyedit across the book: sentences that had lost their subject,
   consistency, footnote format
 - **The drafts open with a copyright page.** The PDF and EPUB carried
