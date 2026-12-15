@@ -13,6 +13,21 @@ Both are plain markdown with the guidance in HTML comments, so you delete the co
 
 Both are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), apart from the rest of the book. Copy them, adapt them, use them at work; credit the book and go.
 
+## Already have a room?
+
+Then you may not need this. Event storming, example mapping and the three amigos conversation are older forms of the same room, and each has a longer record than this one. The template exists because a team without an established practice needs a shape to start from. If your refinement, or any of those, already builds a genuinely shared picture, you already have what the template is for.
+
+Keep your room and steal the gate: the moment the team says this is decided, before which the agent doesn't run.
+
+The same goes for a team that already runs RFCs or design-doc reviews and keeps decision records. An RFC with required approvals is a review request on a spec, and what the gate adds to it is small:
+
+- a trigger says which decisions have to go through
+- each person's reading goes in before anyone has seen where the others landed
+- an objection blocks, whoever raises it
+- the spec is judged by whether the people who will build on it could explain the decision without the document, where an RFC is approved when the document is good enough
+
+The argument for all of this is in [the Agora](/chapters/agora), and the older forms are listed under [Sources](/further-reading#sources).
+
 ## Does this need the template?
 
 Most work never does. The trigger is a list, read out loud when the work is picked up, so the triage is never one person's call:
@@ -145,6 +160,7 @@ A room can nod along the way a model does. The consent round forces everyone to 
 
 The template evolves faster than the draft does. Changes to this page and to the two files are listed here, newest first.
 
+- **2026-12-15** — new section, *Already have a room?*, at the top. The book has said since the Agora was rewritten that a team with event storming, example mapping, the three amigos, or an RFC practice already has most of this and should keep it and take the gate. This page handed over the template without saying so.
 - **2026-12-11** — brought up to Appendix B and D as rewritten on 2026-12-10, which changed more than any update before it. The fast path became a trigger: a list of five questions read out loud, with a probe and a pair as the two short routes. The spec has a named owner who does not rotate. The Stakeholder Navigator sits in the session instead of staying out of it. Everyone brings two written lines before the room converges. The read-back has three answers, consent, objection and concern, and the gate has rules for when a check fails. The window between gate and run is one working day. A third form, owner-led without a meeting, is named alongside the room and async, with the five things any form has to keep. In async the owner holds the pen and a merge lead calls convergence. Both template files follow: `spec.md` gains the owner, the two lines and the three answers, and `spec-review-request.md` splits the merge owner into owner and merge lead.
 - **2026-09-01** — cadence corrected to match Appendix B, which lowered it: two or three sessions in a *week*, with three in a day named as a ceiling rather than a target. This page had carried the older, harder claim. Sizing also picks up what a gated spec is sized to, one agent run and one review.
 - **2026-08-09** — first live version, matching Appendix B and Appendix D as printed in the 2026-08-09 draft.
