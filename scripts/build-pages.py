@@ -21,6 +21,8 @@ Two kinds of page, and the difference is one meta tag:
 Do not add a Disallow for /chapters/ to robots.txt. A page that cannot be
 crawled cannot have its noindex read either, so blocking them would leave
 them eligible to appear as bare URLs - the opposite of the intent.
+The named AI training crawlers are the exception: they build no search
+index, and the book's text is not offered for training.
 
 Run after changing the manifest in chapters/reader.js:
     python scripts/build-pages.py
@@ -135,9 +137,33 @@ write("sitemap.xml",
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       '%s\n</urlset>\n' % urls)
 
-# No Disallow: /chapters/. They carry noindex, and a crawler has to fetch a
+# No Disallow: /chapters/ for everyone. They carry noindex, and a crawler has to fetch a
 # page to see that; blocking it would strand them as bare URLs instead.
-write("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
+#
+# The crawlers that only collect text for AI training are the exception. They
+# build no search index, so there is no listing for noindex to prevent.
+ROBOTS = """User-agent: *
+Allow: /
+
+# Crawlers that collect text for AI training: the book's text is off limits,
+# the rest of the site is not. Search and assistants that answer with a link
+# follow the rule above.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+Allow: /
+Allow: /chapters/figures/
+Disallow: /chapters/
+Disallow: /left-of-the-loop-draft.pdf
+Disallow: /left-of-the-loop-draft.epub
+
+Sitemap: %s/sitemap.xml
+"""
+write("robots.txt", ROBOTS % SITE)
 
 print("living pages: %d" % len(LIVING))
 print("chapter pages: %d (noindex)" % len(chapters))

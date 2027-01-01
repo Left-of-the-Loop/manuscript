@@ -97,11 +97,14 @@ canonical URL now has a small HTML shell of its own:
   never listed. `/template` and `/further-reading` are indexable,
   because the book prints those URLs and a reader has to be able to find
   them.
-- **Do not add `Disallow: /chapters/` to `robots.txt`.** A page that
+- **Do not add `Disallow: /chapters/` for all crawlers to `robots.txt`.** A page that
   cannot be crawled cannot have its `noindex` read either, which would
   leave the chapters eligible to appear as bare URLs — the opposite of
   the intent. `sitemap.xml` lists only the four indexable pages;
   noindexed URLs do not belong in a sitemap.
+- **AI training crawlers are the exception.** `robots.txt` names them and
+  asks them to leave the chapters and the draft PDF and EPUB alone. They
+  build no search index, so `noindex` has nothing to prevent there.
 - The manifest maps a short share slug (`agora`) to the upstream file
   basename (`205-the-agora`), which names the markdown source. The file
   basename works as a URL alias, and `/404.html?chapter=<slug>` works
